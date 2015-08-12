@@ -19,15 +19,15 @@ GOOi ("Good-sized Optional Open interface") is a simple Android-oriented LÖVE l
 
 With this code you get a nice button which actually does something:
 
-> require "gooi"
-> function love.load()
->    gooi.newButton("btn_1", "The button"):onPress(function() love.graphics.setBackgroundColor(0, 127, 0) end)
-> end
-> function love.draw()
->    gooi.draw()
-> end
-> function love.mousepressed(button, x, y) gooi.pressed() end
-> function love.mousereleased(button, x, y) gooi.released() end
+```require "gooi"
+function love.load()
+   gooi.newButton("btn_1", "The button"):onPress(function() love.graphics.setBackgroundColor(0, 127, 0) end)
+end
+function love.draw()
+    gooi.draw()
+end
+function love.mousepressed(button, x, y) gooi.pressed() end
+function love.mousereleased(button, x, y) gooi.released() end```
 
 In the code above we're creating a button with the minimum required parameters, and ID and a label, bounds and other properties will be set by default. Just after creating the button we set its _press_ event, sending a function.
 
