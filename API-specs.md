@@ -14,3 +14,15 @@ G - gooi.newLabel      (id, label, x, y, w, h, image, orientation,  group)
 H - gooi.newRadio      (id, label, x, y, w, h, selected, radioGroup, group)
 I - gooi.newTextfield  (id, text, x, y, w, h, group)
 ```
+
+In the above list the components are separated in 2 groups: The ones which need no label/text and the ones needing it. In the the 1st group (A to D) the only required value is the ID, if, e.g. you create a Joystick like this:
+
+```lua
+gooi.newJoystick("joy_1")
+```
+
+...then you get a new Joystick, with bounds x = 10, y = 10, w = 100 and h = 100, like this:
+
+![Joystick image](http://s24.postimg.org/i887ivwcl/image.png)
+
+Rest under construction... :)
