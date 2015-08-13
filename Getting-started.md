@@ -2,15 +2,15 @@
 
 GOOi (Good-sized Optional Open interface) is a simple Android-oriented LÖVE library which helps you to create _cute_ GUI's, it has events support (pressing, releasing and movement events). GOOi works in desktop computers as well, it currently features:
 
-* Labels
-* Buttons
+* Joysticks
 * Sliders
+* Spinners
+* Progress bars
+* Buttons
 * Check boxes
+* Labels
 * Radio buttons
 * Text fields
-* Progress bars
-* Spinners
-* Joysticks
 * Tooltips
 
 ### Examples
