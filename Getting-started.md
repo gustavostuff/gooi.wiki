@@ -52,4 +52,4 @@ The demo on this repository it's around 100 lines, and creates an event-rich and
 
 ***
 
-**GOOi is still in development and if you find any issue (you will), suggestion or comment please feel free to report it.**
+**GOOi is still in development and if you find any issue (you will), suggestion or comment please feel free to tell me!**
