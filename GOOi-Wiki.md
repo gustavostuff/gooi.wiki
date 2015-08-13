@@ -10,7 +10,7 @@ GOOi (Good-sized Optional Open interface) is a simple Android-oriented LÖVE lib
 * Check boxes
 * Radio buttons
 * Text fields
-* Progess bars
+* Progress bars
 * Spinners
 * Joysticks
 * Tooltips
