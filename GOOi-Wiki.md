@@ -34,7 +34,7 @@ function love.mousereleased(button, x, y) gooi.released() end
 ```
 In the code above we're creating a button with the minimum required parameters, an ID and a label, bounds and other properties will be set by default. Just after creating the button, we set its _press_ event, sending a function. The result will be something like this:
 
-![button image](http://s11.postimg.org/dhn18kxn7/image.png)
+![button image](http://s23.postimg.org/8q4x64zyz/Captura_de_pantalla_2015_08_12_21_40_32.png)
 
 ### More parameters
 
