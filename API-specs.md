@@ -17,15 +17,15 @@ I - gooi.newTextfield  (id, text,  x, y, w, h, group)
 
 There are some general _rules_ we may mention, not rules, more like default _sets_:
 
-* When 'x' and 'x' coordinates are not specified for a component, they're x = 10 and y = 10.
+* When 'x' and 'y' coordinates are not specified, they're 10 and 10.
 * When 'w' and 'h' are to given, they adjust to the component text.
 * 'value' is zero by default.
-* 'group' is "default" if not specified (same for radio buttons in a given group).
+* 'group' is "default" if not specified (same for 'radioGroup').
 * 'min', 'max' and 'step' are 0, 10 and 1 by default.
-* Ckeck boxes and radios are unchecked by default.
-* orientation in labels is "center" by default (it can be "left" or "right").
+* Check boxes and radios are unchecked by default.
+* Orientation in labels is "center" by default (it can be "left" or "right").
 
-There are 2 basic types of components, the ones which need no label/text and the ones needing it. In the the 1st group (A to D) the only required value is the ID. If. let's say, you create a Joystick like this:
+There are 2 basic types of components, the ones which need no label/text and the ones needing it. In the 1st group (A to D) the only required value is the ID. If. let's say, you create a Joystick like this:
 
 ```lua
 gooi.newJoystick("joy_1")
