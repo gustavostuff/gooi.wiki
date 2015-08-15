@@ -25,7 +25,7 @@ There are some general _rules_ we may mention, not rules, more like default _set
 * Check boxes and radios are unchecked by default.
 * Orientation in labels is "center" by default (it can be "left" or "right").
 
-There are 2 basic types of components, the ones which need no label/text and the ones needing it. In the 1st group (A to D) the only required value is the ID. If. let's say, you create a Joystick like this:
+There are 2 basic types of components, the ones which need no label/text and the ones needing it. In the 1st group (A to D) the only required value is the ID. If, let's say, you create a Joystick like this:
 
 ```lua
 gooi.newJoystick("joy_1")
@@ -36,4 +36,4 @@ gooi.newJoystick("joy_1")
 ![Joystick image](http://s24.postimg.org/i887ivwcl/image.png)
 
 
-Rest under construction... :)
+Rest under construction..
