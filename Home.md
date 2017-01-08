@@ -6,5 +6,5 @@ GÖÖi (Good-sized Öptional Öpen interface) is a GUI [LÖVE](https://love2d.or
 
 # What is not?
 
-* GÖÖi is not an immediate mode GUI like [SUIT](https://love2d.org/forums/viewtopic.php?f=5&t=81522)
+* GÖÖi is not an immediate mode GUI like [SUIT](https://github.com/vrld/SUIT)
 * GÖÖi has not an embedded class system, the components are initially defined by component.lua and a bunch of particular characteristics are defined by gooi.lua
