@@ -4,78 +4,53 @@
 
 
 #Label
-
-### Builders:
-```lua
-gooi.newLabel()-- Default text = ""
-gooi.newLabel(text)
-gooi.newLabel(text, x, y)
-gooi.newLabel(text, x, y, w, h)
-gooi.newLabel({
-    text = text,
-    x = x,
-    y = y,
-    w = w,
-    h = h,
-    align = align,
-    icon = icon
-})
-```
-where:
-* text = Text for the label (string)
-* x = X coordinate (number)
-* y = Y coordinate (number)
-* w = Width (number)
-* h = Height (number)
-* align = Text orientation (string)
-* icon = Path to image (string) or [Image](https://love2d.org/wiki/Image) object
-* group = Drawing group control (string)
-
-### Functions:
-```lua
-:setText(text)
-```
-where:
-* text = any object, it uses tostring()
-```lua
-:setAlign(align)
-```
-where:
-* align = "left", "center" or "right" (string)
-```lua
-:setIcon(icon)
-```
-where:
-* icon = "path/to/icon.png" or an [Image](https://love2d.org/wiki/Image)
-
-#Button
-
 ### Builder:
 ```lua
-gooi.newButton(text, x, y, w, h)
+-- gooi.newLabel([table|string[,number,number[,number,number]]])
+gooi.newLabel()-- Default text = ""
+gooi.newLabel("text")
+gooi.newLabel("text", 4, 8)
+gooi.newLabel("text", 4, 8, 100, 25)
+gooi.newLabel({
+    text = "text",
+    x = 4,
+    y = 8,
+    w = 100,
+    h = 25,
+    align = "left",
+    icon = "images/icon.png"
+})
 ```
-where:
-* text = Text for the label (string)
-* x = X coordinate (number)
-* y = Y coordinate (number)
-* w = Width (number)
-* h = Height (number)
-
 ### Functions:
 ```lua
-:setText(text)
+:setText(text)-- any object, it uses tostring() internally
+:setAlign(align)-- string, "left", "center" or "right"
+:setIcon(icon)-- string or [Image](https://love2d.org/wiki/Image) object
 ```
-where:
-* text = any object, it uses tostring()
+
+#Button
+### Builder:
 ```lua
-:setAlign(align)
+-- gooi.newButton([table|string[,number,number[,number,number]]])
+gooi.newButton()
+gooi.newButton("text")
+gooi.newButton("text", 4, 8)
+gooi.newButton("text", 4, 8, 100, 25)
+gooi.newLabel({
+    text = "text",
+    x = 4,
+    y = 8,
+    w = 100,
+    h = 25,
+    align = "left",
+    icon = "images/icon.png"
+})
 ```
-where:
-* align = "left", "center" or "right" (string)
+### Functions:
 ```lua
-:setIcon(icon)
+:setText(text)-- any object, it uses tostring() internally
+:setAlign(align)-- string, "left", "center" or "right"
+:setIcon(icon)-- string or [Image](https://love2d.org/wiki/Image) object
 ```
-where:
-* icon = "path/to/icon.png" or an [Image](https://love2d.org/wiki/Image)
 
 #Slider
