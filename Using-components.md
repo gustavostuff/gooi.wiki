@@ -33,7 +33,7 @@ gooi.newLabel({
     h = 25,
     align = "left", -- text alignment
     icon = "images/icon.png",
-    group = "grp1" -- See details in "Using groups"
+    group = "grp1" -- See details in "Using groups" section
 })
 ```
 ### Functions:
@@ -259,7 +259,7 @@ gooi.newKnob({
 * setValue(number) ➤ A number between 0 and 1
 
 #Panel
-For this component see Panels section
+For this component see [Using panels](https://github.com/tavuntu/gooi/wiki/Using-panels) section
 
 #Tooltip
 A tooltip is not a component itselft but an attribute, the usage is simple:
@@ -270,7 +270,7 @@ gooi.newButton("new button"):setTooltip("this is a tooltip")
 #Generic component
 
 Generic components are created implicitly, the following functions can be used for any of them (labels, buttons, joysticks, etc.):
-* setGroup(string) ➤ Defines the GUI group, see Groups for details
+* setGroup(string) ➤ Defines the GUI group, see [Using groups](https://github.com/tavuntu/gooi/wiki/Using-groups) for details
 * setVisible(boolean) ➤ To hide/show the current component and its children, if any
 * setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
 * setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
