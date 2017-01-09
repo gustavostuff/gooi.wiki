@@ -55,9 +55,9 @@ gooi.newButton({
 })
 ```
 ### Functions:
-* setText(string|number) -- it uses tostring() internally
-* setAlign(string) -- "left", "center" or "right"
-* setIcon(string|[Image](https://love2d.org/wiki/Image)) -- the string is the path to image
+* setText(string|number) ➤ It uses tostring() internally
+* setAlign(string) ➤ "left", "center" or "right"
+* setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
 #Slider
 ###Builder:
@@ -80,9 +80,9 @@ gooi.newSlider({
 })
 ```
 ### Functions:
-* vertical() -- changes horizontal to vertical mode
-* setValue(number) -- a number between 0 and 1
-* getValue() -- returns the value with 2 decimals like 2.37
+* vertical() ➤ Changes horizontal to vertical mode
+* setValue(number) ➤ A number between 0 and 1
+* getValue() ➤ Returns the value with 2 decimals like 2.37
 
 #Check Box
 ###Builder:
@@ -105,7 +105,7 @@ gooi.newCheck({
 })
 ```
 ### Functions:
-* change() -- toogles checked state
+* change() ➤ Toogle checked state
 
 #Radio Button
 ###Builder:
@@ -129,8 +129,8 @@ gooi.newRadio({
 })
 ```
 ### Functions:
-* setRadioGroup(string) -- prefereably diferent to any GUI group
-* select() -- selects this radio
+* setRadioGroup(string) ➤ Prefereably diferent to any GUI group
+* select() ➤ Selects this radio
 
 #Text Field
 ###Builder:
@@ -152,8 +152,8 @@ gooi.newText({
 })
 ```
 ### Functions:
-* getText() -- returns the current text
-* setText(string) -- sets the text
+* getText() ➤ Returns the current text
+* setText(string) ➤ Sets the text
 
 #Progress Bar
 ### Builder:
@@ -175,7 +175,7 @@ gooi.newBar({
 })
 ```
 ### Functions:
-* changeValue(number[,delta]) -- number must be between 0 and 1, use delta for a gradual change
-* decreaseAt(number) -- number = amount per second, it automatically changes value over time
-* increaseAt(number) -- same as decreaseAt(), in the other direction
-* setWidth(w) -- sets the width of the component
+* changeValue(number[,delta]) ➤ Number must be between 0 and 1, use delta for a gradual change
+* decreaseAt(number) ➤ Number = amount per second, it automatically changes value over time
+* increaseAt(number) ➤ Same as decreaseAt(), in the other direction
+* setWidth(w) ➤ Sets the width of the component
