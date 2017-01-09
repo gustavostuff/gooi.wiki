@@ -276,7 +276,7 @@ Generic components are created implicitly, the following functions can be used f
 * setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
 * setGroupEnable(string) ➤ Applies setEnabled() to all the components of a given group
 * getByGroup(string) ➤ Gets a list of elements matching the group like "menu_screen"
-* getByGroupAndType(string, string) ➤ "spinner" and "button", for instance
+* getByGroupAndType(string, string) ➤ "select_character_screen" and "button", for instance
 * setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque
 * setBounds(string) ➤ Sets the bounds of the component, useful for the "free" ones (no layout)
 * overIt([number,number]) ➤ Returns true if the mouse or touch is over the given component
