@@ -11,7 +11,7 @@
 * [Panel](#panel)
 * [Tooltip](#tooltip)
 
-For the Common API, see this:
+Part of the API is applicable for any component, see this:
 * [Generic Component](#generic-component)
 
 
