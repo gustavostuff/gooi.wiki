@@ -46,6 +46,8 @@ function love.load()
 	end)
 	:bg("#FFFF00")-- yellow
 	:fg({0, 0, 0})-- black
+	:setRadius(6)-- corner radius
+
 end
 
 function love.draw()
@@ -80,6 +82,7 @@ function love.load()
 	end)
 	:bg("#FFFF00")-- yellow
 	:fg({0, 0, 0})-- black
+	:setRadius(6)-- corner radius
 
 	slider = gooi.newSlider(1)-- move it to change from yellow to red
 end
