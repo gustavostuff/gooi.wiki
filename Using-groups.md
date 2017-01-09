@@ -15,7 +15,7 @@ end
 
 ###Please note:
 
-* If one or more components are not being drawn, (using the gooi.draw([group]) function) this doesn't mean they won't react to clicks and stuff. For this reason, setEnabled() or setGroupEnabled() need to be used in conjunction, so we make sure they will be invisible _and_ disabled
+* If one or more components are not being drawn, (using the gooi.draw([string]) function) this doesn't mean they won't react to clicks and stuff. For this reason, setEnabled() or setGroupEnabled() need to be used in conjunction, so we make sure they will be invisible _and_ disabled
 * In a different approach, if a component is explicitly hidden using ```setVisible(false)```, then we don't need to worry about using ```setEnabled(false)``` right after, the component won't do anything as long as we don't show it again
 * It's important to differentiate between "[groups](https://github.com/tavuntu/gooi/wiki/Using-groups)" and "radio groups", the first ones are for any component, the other ones are for [Radio Buttons](https://github.com/tavuntu/gooi/wiki/Using-components#radio-button) only, here's a more elaborated example:
 
