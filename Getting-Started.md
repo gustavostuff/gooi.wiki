@@ -32,26 +32,27 @@ Result:
 ```lua
 require "gooi"
 function love.load()
-	gooi.newButton({
-		text = "Exit",
-		x = 100,
-		y = 100,
-		w = 150,
-		h = 35,
-		align = "left"
-	}):onRelease(function()
-		gooi.confirm("Are you sure?", function()
-			love.event.quit()
-		end)
-	end)
-	:bg("#FFFF00")-- yellow
-	:fg({0, 0, 0})-- black
-	:setRadius(6)-- corner radius
+    gooi.newButton({
+        text = "Exit",
+        x = 100,
+        y = 100,
+        w = 150,
+        h = 35,
+        align = "left"
+    }):onRelease(function()
+        gooi.confirm("Are you sure?", function()
+            love.event.quit()
+        end)
+    end)
+    :bg("#FFFF00")-- yellow
+    :fg({0, 0, 0})-- black
+    :setRadius(6)-- corner radius
+    :border(3, "#FF8800")-- 3 pixels width, orange
 
 end
 
 function love.draw()
-	gooi.draw()
+    gooi.draw()
 end
 
 function love.mousepressed(x, y, button)  gooi.pressed() end
@@ -60,8 +61,8 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-[![btn_more_1.png](https://s28.postimg.org/gs0iym1ct/btn_more_1.png)](https://postimg.org/image/oxikwrpll/)
-[![btn_more_2.png](https://s28.postimg.org/qobe19cot/btn_more_2.png)](https://postimg.org/image/ssvr2cebd/)
+[![btn_more_1.png](https://s30.postimg.org/eoj7o19ox/btn_more_1.png)](https://postimg.org/image/6vsjw23pp/)
+[![btn_more_2.png](https://s29.postimg.org/a0fr43ref/btn_more_2.png)](https://postimg.org/image/fbunotdgz/)
 
 ## Channeling a value:
 
@@ -83,6 +84,7 @@ function love.load()
 	:bg("#FFFF00")-- yellow
 	:fg({0, 0, 0})-- black
 	:setRadius(6)-- corner radius
+	:border(3, "#FF8800")-- 3 pixels width, orange
 
 	slider = gooi.newSlider(1)-- move it to change from yellow to red
 end
@@ -100,4 +102,4 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-[![btn_more_3.png](https://s24.postimg.org/fmm74mtx1/btn_more_3.png)](https://postimg.org/image/hr6k5pvjl/)
+[![btn_more_3.png](https://s29.postimg.org/g8n5tt91z/btn_more_3.png)](https://postimg.org/image/wjn9q4ljn/)
