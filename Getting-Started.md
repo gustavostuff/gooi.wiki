@@ -1,4 +1,4 @@
-Let's create a button with an event, X and Y coordinates are 10 and 10 by default, width and height fit the text:
+Let's create a button with an event. X and Y coordinates are 10 and 10 by default, width and height fit the text:
 
 ```lua
 require "gooi"
