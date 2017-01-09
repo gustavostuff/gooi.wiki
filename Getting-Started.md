@@ -91,7 +91,7 @@ end
 
 function love.update(dt)
 	gooi.update(dt)
-	btn:bg({255, slider:getValue() * 255, 0})
+	btn.bgColor[2] = slider:getValue() * 255
 end
 
 function love.draw()
