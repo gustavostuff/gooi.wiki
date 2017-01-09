@@ -1,6 +1,10 @@
 * [Label](#label)
 * [Button](#button)
 * [Slider](#slider)
+* [Check Box](#check-box)
+* [Radio Button](#radio-button)
+* [Text Field](#text-field)
+* [Progress Bar](#progress-bar)
 
 
 #Label
@@ -10,7 +14,6 @@ gooi.newLabel([table|string[,number,number[,number,number]]])
 ```
 ```lua
 -- Examples:
-gooi.newLabel()
 gooi.newLabel("label")
 gooi.newLabel("label", 4, 8)
 gooi.newLabel("label", 4, 8, 100, 25)
@@ -37,7 +40,6 @@ gooi.newButton([table|string[,number,number[,number,number]]])
 ```
 ```lua
 -- Examples:
-gooi.newButton()
 gooi.newButton("button")
 gooi.newButton("button", 4, 8)
 gooi.newButton("button", 4, 8, 100, 25)
@@ -89,7 +91,6 @@ gooi.newCheck([table|string[,number,number[,number,number]]])
 ```
 ```lua
 -- Examples:
-gooi.newCheck()-- Default value = 0.5
 gooi.newCheck("checkbox")
 gooi.newCheck("checkbox", 4, 8)
 gooi.newCheck("checkbox", 4, 8, 100, 25)
@@ -113,8 +114,7 @@ gooi.newRadio([table|string,string[,number,number[,number,number]]])
 ```
 ```lua
 -- Examples:
-gooi.newRadio()-- Default value = 0.5
-gooi.newRadio("radio")gooi.newRadio("radio", "civil-status", 4, 8)
+gooi.newRadio("radio", "civil-status")
 gooi.newRadio("radio", "civil-status", 4, 8)
 gooi.newRadio("radio", "civil-status", 4, 8, 100, 25)
 gooi.newRadio({
@@ -124,8 +124,58 @@ gooi.newRadio({
     y = 8,
     w = 100,
     h = 25,
+    selected = true, -- default = false
     group = "grp1",
 })
 ```
 ### Functions:
 * setRadioGroup(string) -- prefereably diferent to any GUI group
+* select() -- selects this radio
+
+#Text Field
+###Builder:
+```lua
+gooi.newText([table|string[,number,number[,number,number]]])
+```
+```lua
+-- Examples:
+gooi.newText("text")
+gooi.newText("text", 4, 8)
+gooi.newText("text", 4, 8, 100, 25)
+gooi.newText({
+    text = "radio",
+    x = 4,
+    y = 8,
+    w = 100,
+    h = 25,
+    group = "grp1",
+})
+```
+### Functions:
+* getText() -- returns the current text
+* setText(string) -- sets the text
+
+#Progress Bar
+### Builder:
+```lua
+gooi.newBar([table|value[,number,number[,number,number]]])
+```
+```lua
+-- Examples:
+gooi.newBar(0.75) -- default value = 0.5
+gooi.newBar(0.75, 4, 8)
+gooi.newBar(0.75, 4, 8, 100, 25)
+gooi.newBar({
+    value = 0.75,
+    x = 4,
+    y = 8,
+    w = 100,
+    h = 25,
+    group = "grp1"
+})
+```
+### Functions:
+* changeValue(number[,delta]) -- number must be between 0 and 1, use delta for a gradual change
+* decreaseAt(number) -- number = amount per second, it automatically changes value over time
+* increaseAt(number) -- same as decreaseAt(), in the other direction
+* setWidth(w) -- sets the width of the component
