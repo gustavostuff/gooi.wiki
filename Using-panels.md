@@ -45,7 +45,8 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 #Game layout
 
-This layout was made for "in game" GUI's, so you can easily put element in "top-right", "bottom-left" and so on.
+This layout was made for "in game" GUI's, so you can easily put components in "top-right", "bottom-left" and so on.
+
 ![game_layout](https://s29.postimg.org/3s5pyo82v/ss4.png)
 
 This would be the code:
