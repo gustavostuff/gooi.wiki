@@ -26,7 +26,7 @@ gooi.newLabel({
     h = 25,
     align = "left", -- text alignment
     icon = "images/icon.png",
-    group = "grp1"
+    group = "grp1" -- See details in "Using groups"
 })
 ```
 ### Functions:
@@ -221,7 +221,7 @@ gooi.newJoy({
     size = 100, -- width and height
     deadZone = 0.2 -- deadzone = 20%
     image = "images/icon.png",
-    group = "grp1" -- See details in "Using groups"
+    group = "grp1"
 })
 ```
 ### Functions:
