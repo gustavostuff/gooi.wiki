@@ -63,7 +63,7 @@ Result:
 [![btn_more_1.png](https://s28.postimg.org/gs0iym1ct/btn_more_1.png)](https://postimg.org/image/oxikwrpll/)
 [![btn_more_2.png](https://s28.postimg.org/qobe19cot/btn_more_2.png)](https://postimg.org/image/ssvr2cebd/)
 
-## Canalize a value:
+## Channeling a value:
 
 ```lua
 require "gooi"
