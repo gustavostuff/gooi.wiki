@@ -1,9 +1,9 @@
 GÖÖi uses a style object which accepts the following properties:
 ```lua
 style = {
-	font = gr.newFont(fontDir.."ProggySquare.ttf", 16),
-	fgColor = "#ffffff",
-	bgColor = "#25AAE1F0",
+	font = gr.newFont("ProggySquare.ttf", 16),
+	fgColor = "#FFFFFF",
+	bgColor = "#FF8800F0",-- Orange with transparency
 	mode3d = true,
 	glass = true,
 	radius = 3,
