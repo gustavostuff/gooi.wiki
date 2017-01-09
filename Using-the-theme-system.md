@@ -14,6 +14,6 @@ gooi.setStyle(style)-- Applies the style
 
 Important notes:
 
-* Set the style before acreating any element
-* For styling of an individual component see Using components
+* Set the style before creating any element
+* For styling of an individual component see [Generic component](https://github.com/tavuntu/gooi/wiki/Using-components#generic-component)
 
