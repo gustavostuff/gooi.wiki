@@ -226,3 +226,6 @@ gooi.newJoy({
 ```
 ### Functions:
 * setImage(string|[Image](https://love2d.org/wiki/Image)) ➤ Sets an image as the actual joystick
+* noSpring() ➤ Using this, the joystick stays in the given position/direction
+* xValue() ➤ Return the horizontal value, a number between 0 and 1
+* yValue() ➤ Return the vertical value, a number between 0 and 1
