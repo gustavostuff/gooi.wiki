@@ -8,6 +8,8 @@
 * [Spinner](#spinner)
 * [Joystick](#joystick)
 * [Knob](#knob)
+* [Panel](#panel)
+* [Tooltip](#tooltip)
 
 
 #Label
@@ -255,3 +257,9 @@ gooi.newKnob({
 
 #Panel
 For this component see Panels section
+
+#Tooltip
+A tooltip is not a component itselft but an attribute, the usage is simple:
+```lua
+gooi.newButton("new button"):setTooltip("this is a tooltip")
+```
