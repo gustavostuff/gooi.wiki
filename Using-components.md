@@ -5,6 +5,7 @@
 * [Radio Button](#radio-button)
 * [Text Field](#text-field)
 * [Progress Bar](#progress-bar)
+* [Spinner](#spinner)
 
 
 #Label
@@ -179,3 +180,27 @@ gooi.newBar({
 * decreaseAt(number) ➤ Number = amount per second, it automatically changes value over time
 * increaseAt(number) ➤ Same as decreaseAt(), in the other direction
 * setWidth(w) ➤ Sets the width of the component
+
+#Spinner
+### Builder:
+```lua
+gooi.newSpinner([table|number,number,number[,number,number[,number,number]]])
+```
+```lua
+-- Examples:
+gooi.newSpinner(-20, 20, 0) -- Min, max and current value
+gooi.newSpinner(-20, 20, 0, 4, 8, 100, 25)
+gooi.newSpinner({
+    min = -20,
+    max = 20,
+    value = 0,
+    x = 4,
+    y = 8,
+    w = 100,
+    h = 25,
+    group = "grp1"
+})
+```
+### Functions:
+* add() ➤ Adds 1 to the current value
+* remove() ➤ Subtracts 1 to the current value
