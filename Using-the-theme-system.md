@@ -12,3 +12,8 @@ style = {
 gooi.setStyle(style)-- Applies the style
 ```
 
+Important notes:
+
+* Set the style before acreating any element
+* For styling of an individual component see Using components
+
