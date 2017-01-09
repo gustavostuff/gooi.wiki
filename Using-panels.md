@@ -70,5 +70,5 @@ function love.mousereleased(x, y, button) gooi.released() end
 #Functions
 
 * add([component](https://github.com/tavuntu/gooi/blob/master/gooi/component.lua)[,string]) ➤ it adds a new component to the panel (the string is for game layout and it can be "t-l", "t-r", "b-l" or "b-r")
-* setRowspan(number, number, number) ➤ It sets the rowspan on the given rown and column (grid only)
+* setRowspan(number, number, number) ➤ It sets the rowspan on the given row and column, the order is row, column, span (grid only)
 * setColspan(number, number, number) ➤ Yeah, the same
