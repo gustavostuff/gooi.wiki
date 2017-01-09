@@ -129,7 +129,7 @@ gooi.newRadio({
 })
 ```
 ### Functions:
-* setRadioGroup(string) ➤ Prefereably diferent to any GUI group
+* setRadioGroup(string) ➤ Different to any GUI group, prefereably
 * select() ➤ Selects this radio
 
 #Text Field
