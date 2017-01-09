@@ -11,6 +11,9 @@
 * [Panel](#panel)
 * [Tooltip](#tooltip)
 
+For the Common API, see this:
+* [Generic Component](generic-component)
+
 
 #Label
 ### Builder:
@@ -263,3 +266,13 @@ A tooltip is not a component itselft but an attribute, the usage is simple:
 ```lua
 gooi.newButton("new button"):setTooltip("this is a tooltip")
 ```
+
+#Generic component
+
+Generic components are created implicitly, the following functions can be used for any of them (labels, buttons, joysticks, etc.):
+* setVisible(boolean) ➤ To hide/show the current component and its children, if any
+* setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
+* setGroup(string) ➤ Defines the GUI group, see Groups for details
+* setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque = true
+* setBounds(string) ➤ Sets the bounds of the component, makes sense for the "free" ones (no layout)
+* overIt([number,number]) ➤ Returns true if the mouse or touch is over the given component
