@@ -5,6 +5,7 @@
 * [Radio Button](#radio-button)
 * [Text Field](#text-field)
 * [Progress Bar](#progress-bar)
+* [Spinner](#spinner)
 * [Joystick](#joystick)
 * [Knob](#knob)
 
@@ -253,4 +254,4 @@ gooi.newKnob({
 * setValue(number) ➤ A number between 0 and 1
 
 #Panel
-for this component see Panels section
+For this component see Panels section
