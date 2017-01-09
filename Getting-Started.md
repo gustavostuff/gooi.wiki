@@ -102,4 +102,4 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-[![btn_more_3.png](https://s29.postimg.org/g8n5tt91z/btn_more_3.png)](https://postimg.org/image/wjn9q4ljn/)
+[![btn_more_3.png](https://s27.postimg.org/t3lbjq6yb/btn_more_3.png)](https://postimg.org/image/vkx2qzqun/)
