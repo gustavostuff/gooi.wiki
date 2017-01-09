@@ -29,9 +29,9 @@ gooi.newLabel({
 })
 ```
 ### Functions:
-* setText(string|number) -- it uses tostring() internally
-* setAlign(string) -- "left", "center" or "right"
-* setIcon(string|[Image](https://love2d.org/wiki/Image)) -- the string is the path to image
+* setText(string|number) ~ It uses tostring() internally
+* setAlign(string) ~ "left", "center" or "right"
+* setIcon(string|[Image](https://love2d.org/wiki/Image)) ~ The string is the path to image
 
 #Button
 ### Builder:
