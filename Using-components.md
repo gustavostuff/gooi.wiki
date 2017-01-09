@@ -6,6 +6,7 @@
 * [Text Field](#text-field)
 * [Progress Bar](#progress-bar)
 * [Joystick](#joystick)
+* [Knob](#knob)
 
 
 #Label
@@ -83,7 +84,7 @@ gooi.newSlider({
 ### Functions:
 * vertical() ➤ Changes horizontal to vertical mode
 * setValue(number) ➤ A number between 0 and 1
-* getValue() ➤ Returns the value with 2 decimals like 2.37
+* getValue() ➤ Returns a number with format #.##
 
 #Check Box
 ###Builder:
@@ -229,3 +230,27 @@ gooi.newJoy({
 * noSpring() ➤ Using this, the joystick stays in the given position/direction
 * xValue() ➤ Return the horizontal value, a number between 0 and 1
 * yValue() ➤ Return the vertical value, a number between 0 and 1
+
+#Knob
+### Builder:
+```lua
+gooi.newKnob([table|number[number,number,number]])
+```
+```lua
+-- Examples:
+gooi.newKnob(0.2)
+gooi.newKnob(0.2, 4, 8, 100)
+gooi.newKnob({
+    value = 0.2 -- default = 0.5
+    x = 4,
+    y = 8,
+    size = 100,-- width and height
+    group = "grp1"
+})
+```
+### Functions:
+* getValue() ➤ Returns a number with fomat #.##
+* setValue(number) ➤ A number between 0 and 1
+
+#Panel
+for this component see Panels section
