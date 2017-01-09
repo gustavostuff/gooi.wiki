@@ -5,7 +5,7 @@
 * [Radio Button](#radio-button)
 * [Text Field](#text-field)
 * [Progress Bar](#progress-bar)
-* [Spinner](#spinner)
+* [Joystick](#joystick)
 
 
 #Label
@@ -202,5 +202,27 @@ gooi.newSpinner({
 })
 ```
 ### Functions:
-* add() ➤ Adds 1 to the current value
-* remove() ➤ Subtracts 1 to the current value
+* plus() ➤ Adds 1 to the current value
+* minus() ➤ Subtracts 1 to the current value
+
+#Joystick
+### Builder:
+```lua
+gooi.newJoy([table|number,number[number,number,[string|(LÖVE Image)]]])
+```
+```lua
+-- Examples:
+gooi.newJoy(100, 100)
+gooi.newJoy(100, 100, 100 , 0.2) -- deadzone = 20%
+gooi.newJoy(100, 100, 100 , 0.2, "path/to/image.png")
+gooi.newJoy({
+    x = 4,
+    y = 8,
+    size = 100, -- width and height
+    deadZone = 0.2 -- deadzone = 20%
+    image = "images/icon.png",
+    group = "grp1" -- See details in "Using groups"
+})
+```
+### Functions:
+* setImage(string|[Image](https://love2d.org/wiki/Image)) ➤ Sets an image as the actual joystick
