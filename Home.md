@@ -2,7 +2,7 @@
 
 # What is GÖÖi?
 
-GÖÖi (Good-sized Öptional Öpen interface) is a GUI [LÖVE](https://love2d.org/) Library oriented to Android, though it can be used in other environments like Windows/Linux/Mac OS. It uses a "declarative" approach, this means that you create the components in one place(love.load(), for instance) and you draw/use them in another place, this doesn't mean you need a line of code to draw each Button or Label :+1: 
+GÖÖi (Good-sized Öptional Öpen interface) is a GUI [LÖVE](https://love2d.org/) Library oriented to Android, though it can be used in other environments like Windows/Linux/Mac OS.
 
 # What isn't GÖÖi?
 
