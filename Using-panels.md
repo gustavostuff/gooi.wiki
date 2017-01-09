@@ -1,4 +1,4 @@
-Panels are components (they are created with component.lua as well) which can hold other components. In GÖÖi, panels and layouts are pretty much the same, because you need to choose either a grid or a game layout when creating them.
+Panels are special components which can hold other components. In GÖÖi, panels and layouts are pretty much the same because you need the first one to access the second one.
 * [Grid layout](#grid-layout)
 * [Game layout](#game-layout)
 * [Functions](#functions)
