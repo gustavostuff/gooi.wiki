@@ -90,7 +90,7 @@ gooi.newSlider({
 ### Functions:
 * vertical() ➤ Changes horizontal to vertical mode
 * setValue(number) ➤ A number between 0 and 1
-* getValue() ➤ Returns a number with format #.##
+* getValue() ➤ Returns a number between 0 and 1, with format #.##
 
 #Check Box
 ###Builder:
@@ -234,8 +234,8 @@ gooi.newJoy({
 ### Functions:
 * setImage(string|[Image](https://love2d.org/wiki/Image)) ➤ Sets an image as the actual joystick
 * noSpring() ➤ Using this, the joystick stays in the given position/direction
-* xValue() ➤ Return the horizontal value, a number between 0 and 1
-* yValue() ➤ Return the vertical value, a number between 0 and 1
+* xValue() ➤ Return the horizontal value, a number between -1 and 1, with format #.##
+* yValue() ➤ Return the vertical value, a number between -1 and 1, with format #.##
 
 #Knob
 ### Builder:
@@ -255,7 +255,7 @@ gooi.newKnob({
 })
 ```
 ### Functions:
-* getValue() ➤ Returns a number with fomat #.##
+* getValue() ➤ Returns a number between 0 and 1, with format #.##
 * setValue(number) ➤ A number between 0 and 1
 
 #Panel
