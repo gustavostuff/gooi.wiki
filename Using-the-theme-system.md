@@ -1,15 +1,15 @@
-GÖÖi uses a style object which accepts the following properties:
+GÖÖi uses a style object with some attribute, here's the default one:
 ```lua
 style = {
 	bgColor = {12, 183, 242, 170}, -- LOVE blue
 	fgColor = {255, 255, 255, 255},
-	tooltipFont = <[Font](https://love2d.org/wiki/Font) object>,
+	tooltipFont = love.graphics.newFont(love.graphics.getWidth() / 70),
 	radius = 3,
 	innerRadius = 3,
 	showBorder = false,
 	borderColor = {12, 183, 242, 255},
 	borderWidth = 2,
-	font = <[Font](https://love2d.org/wiki/Font) object>,
+	font = love.graphics.newFont(love.graphics.getWidth() / 70),
 	mode3d = false,
 	glass = false
 }
