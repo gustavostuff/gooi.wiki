@@ -18,7 +18,7 @@ use:
 ```lua
 gooi.setStyle(style)
 ```
-to apply any style.
+to apply any style, all the attributes are optional.
 
 Important notes:
 
