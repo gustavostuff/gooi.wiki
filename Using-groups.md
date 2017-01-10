@@ -1,4 +1,4 @@
-Groups are just internal labels (given explicitly) to classify the components, so we can choose which ones we need to draw. If no group is specified, the component will be in the "default" group (literally a string = "default") so they will be draw with ```gooi.draw()```. In the other hand, if the code looks like this:
+Groups are just internal labels (given explicitly) to classify the components, so we can choose which ones we need to draw. If no group is specified, the component will be in the "default" group (literally a string = "default") so they will be drawn with ```gooi.draw()```, with no parameters. In the other hand, if the code looks like this:
 ```lua
 btn = gooi.newButton("Start"):setGroup("main_menu")
 ```
@@ -6,7 +6,7 @@ or like this:
 ```lua
 btn = gooi.newButton({text = "Start", group = "main_menu"})
 ```
-then this code will be needed to draw the element:
+then this code will be needed to draw this element and any other in the "main_menu":
 ```lua
 function love.draw()
     gooi.draw("main_menu")
