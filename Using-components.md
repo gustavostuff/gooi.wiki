@@ -280,3 +280,4 @@ Generic components are created implicitly, the following functions can be used f
 * setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque
 * setBounds(string) ➤ Sets the bounds of the component, useful for the "free" ones (no layout)
 * overIt([number,number]) ➤ Returns true if the mouse or touch is over the given component
+* setStyle(object) ➤ An object with the style properties, see [Using the theme system](https://github.com/tavuntu/gooi/wiki/Using-the-theme-system) for details
