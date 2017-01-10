@@ -9,6 +9,7 @@
 * [Joystick](#joystick)
 * [Knob](#knob)
 * [Panel](#panel)
+* [Modal](#modal)
 * [Tooltip](#tooltip)
 
 Part of the API is applicable for any component, see this:
@@ -262,6 +263,23 @@ gooi.newKnob({
 
 #Panel
 For this component see [Using panels](https://github.com/tavuntu/gooi/wiki/Using-panels) section
+
+#Modal
+Modals are little windows which you can't close until you choose an action like "OK", "Cancel" or "Yes". The syntax is simple:
+```lua
+gooi.alert("This is a message!")
+```
+Result:
+
+[![ss8.png](https://s29.postimg.org/ba9knc91z/ss8.png)](https://postimg.org/image/eh446ythv/)
+```lua
+gooi.confirm("Are you sure?", function()
+    -- do something if Yes
+end)
+```
+Result:
+
+[![ss9.png](https://s28.postimg.org/7htysl1bh/ss9.png)](https://postimg.org/image/vlkqgvjs9/)
 
 #Tooltip
 A tooltip is not a component itselft but an attribute, the usage is simple:
