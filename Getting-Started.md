@@ -38,7 +38,8 @@ function love.load()
         y = 100,
         w = 150,
         h = 35,
-        align = "left"
+        align = "left",
+        icon = "imgs/exit.png"
     }):onRelease(function()
         gooi.confirm("Are you sure?", function()
             love.event.quit()
@@ -61,45 +62,44 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-[![btn_more_1.png](https://s30.postimg.org/eoj7o19ox/btn_more_1.png)](https://postimg.org/image/6vsjw23pp/)
-[![btn_more_2.png](https://s29.postimg.org/a0fr43ref/btn_more_2.png)](https://postimg.org/image/fbunotdgz/)
+[![btn_more_1.png](https://s24.postimg.org/dtnxnrcfp/btn_more_1.png)](https://postimg.org/image/7sq8qoptd/)
+[![btn_more_2.png](https://s29.postimg.org/p6kf91knb/btn_more_2.png)](https://postimg.org/image/sq6cyuncz/)
 
 ## Channeling a value:
 
 ```lua
 require "gooi"
 function love.load()
-	btn = gooi.newButton({
-		text = "Exit",
-		x = 100,
-		y = 100,
-		w = 150,
-		h = 35,
-		align = "left"
-	}):onRelease(function()
-		gooi.confirm("Are you sure?", function()
-			love.event.quit()
-		end)
-	end)
-	:bg("#FFFF00")-- yellow
-	:fg({0, 0, 0})-- black
-	:setRadius(6)-- corner radius
-	:border(3, "#FF8800")-- 3 pixels width, orange
+    btn = gooi.newButton({
+        text = "Exit",
+        x = 100,
+        y = 100,
+        w = 150,
+        h = 35,
+        align = "left",
+        icon = "imgs/exit.png"
+    }):onRelease(function()
+        gooi.confirm("Are you sure?", function()
+            love.event.quit()
+        end)
+    end)
+    :bg("#FFFF00")-- yellow
+    :fg({0, 0, 0})-- black
+    :setRadius(6)-- corner radius
+    :border(3, "#FF8800")-- 3 pixels width, orange
 
-	slider = gooi.newSlider(1)-- move it to change from yellow to red
+    slider = gooi.newSlider(1) -- move it to change from yellow to red
 end
-
 function love.update(dt)
 	gooi.update(dt)
 	btn.bgColor[2] = slider:getValue() * 255
 end
-
 function love.draw()
-	gooi.draw()
+    gooi.draw()
 end
 
 function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-[![btn_more_3.png](https://s27.postimg.org/t3lbjq6yb/btn_more_3.png)](https://postimg.org/image/vkx2qzqun/)
+[![btn_more_3.png](https://s28.postimg.org/ibr3ov1rx/btn_more_3.png)](https://postimg.org/image/mxn7x7nax/)
