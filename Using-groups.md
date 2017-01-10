@@ -6,7 +6,7 @@ or like this:
 ```lua
 btn = gooi.newButton({text = "Start", group = "main_menu"})
 ```
-then this code will be needed to draw this element and any other in the "main_menu":
+then this code will be needed to draw this element and any other in the "main_menu" group:
 ```lua
 function love.draw()
     gooi.draw("main_menu")
