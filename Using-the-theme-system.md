@@ -1,4 +1,4 @@
-GÖÖi uses a style object with some attribute, here's the default one:
+GÖÖi uses a style object with some attributes, here's the default one:
 ```lua
 style = {
 	bgColor = {12, 183, 242, 170}, -- LOVE blue
@@ -13,8 +13,12 @@ style = {
 	mode3d = false,
 	glass = false
 }
-gooi.setStyle(style)-- Applies the style
 ```
+use:
+```lua
+gooi.setStyle(style)
+```
+to apply any style.
 
 Important notes:
 
