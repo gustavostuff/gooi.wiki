@@ -16,8 +16,7 @@ The actual code would be this:
 ```lua
 require "gooi"
 function love.load()
-				--x, y, w,   h,  ,layout
-	panelGrid = gooi.newPanel(0, 0, 380, 150, "grid 4x4")
+	panelGrid = gooi.newPanel(0, 0, 380, 150, "grid 4x4") -- x, y, w, h, layout
 	panelGrid:setRowspan(1, 1, 2)
 	panelGrid:setColspan(4, 3, 2)
 	panelGrid:add(
