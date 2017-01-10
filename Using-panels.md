@@ -7,7 +7,7 @@ Panels are special components which can hold other components. In GÖÖi, panels
 
 ![grid_layout](https://s24.postimg.org/6u6r1qmit/ss3.png)
 
-Please note:
+Note:
 * It's a 4x4 grid layout
 * in 1,1 (row 1, column 1) there's a rowspan  = 2
 * in 4,3 there's a colspan  = 2
@@ -49,16 +49,16 @@ This layout was made for "in game" GUI's, so you can easily put components in "t
 
 ![game_layout](https://s29.postimg.org/3s5pyo82v/ss4.png)
 
-This would be the code:
+Code:
 ```lua
 require "gooi"
 function love.load()
 	panelGrid = gooi.newPanel(0, 0, 380, 300, "game")
 	panelGrid:add(gooi.newLabel("Score: 999999"), "t-l")
-	panelGrid:add(gooi.newBar(), "t-r")
-	panelGrid:add(gooi.newJoy({size = 70}), "b-l")
-	panelGrid:add(gooi.newButton("Action 1"), "b-r")
-	panelGrid:add(gooi.newButton("Action 2"), "b-r")
+	panelGrid:add(gooi.newBar(),                  "t-r")
+	panelGrid:add(gooi.newJoy({size = 70}),       "b-l")
+	panelGrid:add(gooi.newButton("Action 1"),     "b-r")
+	panelGrid:add(gooi.newButton("Action 2"),     "b-r")
 end
 function love.draw()
 	gooi.draw()
