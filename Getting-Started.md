@@ -63,7 +63,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 Result:
 
 [![btn_more_1.png](https://s24.postimg.org/dtnxnrcfp/btn_more_1.png)](https://postimg.org/image/7sq8qoptd/)
-[![btn_more_2.png](https://s29.postimg.org/p6kf91knb/btn_more_2.png)](https://postimg.org/image/sq6cyuncz/)
+[![btn_more_2.png](https://s30.postimg.org/42uu35j4x/btn_more_2.png)](https://postimg.org/image/vdg5b2m1p/)
 
 ## Channeling a value:
 
