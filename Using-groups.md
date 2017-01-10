@@ -34,7 +34,7 @@ function love.load()
 	end)
 
 	leftPanel = gooi.newPanel(10, 100, 200, 150, "grid 3x1"):add(
-		-- "radio_group" applies for these 3 radios only:
+		-- "radio_grp" applies for these 3 radios only:
 		gooi.newRadio("Radio 1", "radio_grp"),
 		gooi.newRadio("Radio 2", "radio_grp"),
 		gooi.newRadio("Radio 3", "radio_grp"):select()
