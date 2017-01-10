@@ -1,13 +1,17 @@
 GÖÖi uses a style object which accepts the following properties:
 ```lua
 style = {
-	font = gr.newFont("ProggySquare.ttf", 16),
-	fgColor = "#FFFFFF",
-	bgColor = "#FF8800F0",-- Orange with transparency
-	mode3d = true,
-	glass = true,
+	bgColor = {12, 183, 242, 170}, -- LOVE blue
+	fgColor = {255, 255, 255, 255},
+	tooltipFont = <[Font](https://love2d.org/wiki/Font) object>,
 	radius = 3,
-	innerRadius = 3
+	innerRadius = 3,
+	showBorder = false,
+	borderColor = {12, 183, 242, 255},
+	borderWidth = 2,
+	font = <[Font](https://love2d.org/wiki/Font) object>,
+	mode3d = false,
+	glass = false
 }
 gooi.setStyle(style)-- Applies the style
 ```
