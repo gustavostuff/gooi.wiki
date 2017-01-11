@@ -66,7 +66,7 @@ Result:
 [![btn_more_2.png](https://s30.postimg.org/42uu35j4x/btn_more_2.png)](https://postimg.org/image/vdg5b2m1p/)
 
 ## Channeling a value:
-
+(Note how update operatinos are needed here)
 ```lua
 require "gooi"
 function love.load()
