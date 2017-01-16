@@ -167,7 +167,7 @@ gooi.newText({
 #Progress Bar
 ### Builder:
 ```lua
-gooi.newBar([table|value[,number,number[,number,number]]])
+gooi.newBar([table|number[,number,number[,number,number]]])
 ```
 ```lua
 -- Examples:
