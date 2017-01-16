@@ -184,9 +184,9 @@ gooi.newBar({
 })
 ```
 ### Functions:
-* changeValue(number[,delta]) ➤ Number must be between 0 and 1, use delta for a gradual change
-* getValue() ➤ Returns a number between o and 1, with format #.##
-* decreaseAt(number) ➤ Number = amount per second, it automatically changes value over time
+* changeValue(number[,delta]) ➤ Number between 0 and 1, use delta for a gradual change
+* getValue() ➤ Returns a number between 0 and 1, with format #.##
+* decreaseAt(number) ➤ Amount per second, it automatically changes value over time
 * increaseAt(number) ➤ Same as decreaseAt(), in the other direction
 * setWidth(w) ➤ Sets the width of the component
 
