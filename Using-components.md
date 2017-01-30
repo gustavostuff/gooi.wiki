@@ -305,3 +305,4 @@ Generic components are created implicitly, the following functions can be used f
 * setStyle(object) ➤ An object with the style properties, see [Using the theme system](https://github.com/tavuntu/gooi/wiki/Using-the-theme-system) for details
 * bg([string|table]) ➤ Changes the background, it can be a CSS string or an RGB table
 * fg([string|table]) ➤ Same for the foreground (white by default)
+* setRadius([number,[number]]) ➤ Outer and inner radius (in pixels)
