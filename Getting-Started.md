@@ -25,7 +25,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-[![demo_button.png](https://s30.postimg.org/rp6t2zvup/demo_button.png)](https://postimg.org/image/7htdaoyd9/)
+[![ss1.png](https://s23.postimg.org/e89apmi3v/ss1.png)](https://postimg.org/image/uj9elxulj/)
 
 ## Adding more:
 
@@ -62,8 +62,8 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-[![btn_more_1.png](https://s24.postimg.org/dtnxnrcfp/btn_more_1.png)](https://postimg.org/image/7sq8qoptd/)
-[![btn_more_2.png](https://s30.postimg.org/42uu35j4x/btn_more_2.png)](https://postimg.org/image/vdg5b2m1p/)
+[![ss2.png](https://s28.postimg.org/3rtn6kkm5/ss2.png)](https://postimg.org/image/bxbp4q8ux/)
+[![ss3.png](https://s27.postimg.org/rnhr5lfrn/ss3.png)](https://postimg.org/image/pvosaowen/)
 
 ## Channeling a value:
 (Note how update operations are needed here)
@@ -91,8 +91,8 @@ function love.load()
     slider = gooi.newSlider(1) -- move it to change from yellow to red
 end
 function love.update(dt)
-	gooi.update(dt)
-	btn.bgColor[2] = slider:getValue() * 255
+    gooi.update(dt)
+    btn.style.bgColor[2] = slider:getValue() * 255
 end
 function love.draw()
     gooi.draw()
@@ -102,4 +102,4 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-[![btn_more_3.png](https://s28.postimg.org/ibr3ov1rx/btn_more_3.png)](https://postimg.org/image/mxn7x7nax/)
+[![ss4.png](https://s29.postimg.org/gb4c2msev/ss4.png)](https://postimg.org/image/vju9gem37/)
