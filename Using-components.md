@@ -291,7 +291,7 @@ gooi.newButton("new button"):setTooltip("this is a tooltip")
 
 #Generic component
 
-Generic components are created implicitly, the following functions can be used for any of them (labels, buttons, joysticks, etc.):
+Generic components are created implicitly when a button, a label or any other one is created (something similar to Heritage in Java or Python). This is the list of generic functions:
 * setGroup(string) ➤ Defines the GUI group, see [Using groups](https://github.com/tavuntu/gooi/wiki/Using-groups) for details
 * setVisible(boolean) ➤ To hide/show the current component and its children, if any
 * setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
