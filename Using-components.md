@@ -344,3 +344,5 @@ Generic components are created implicitly when a button, a label or any other on
 * bg([string|table]) ➤ Changes the background, it can be a CSS string or an RGB table
 * fg([string|table]) ➤ Same for the foreground (white by default)
 * setRadius([number,[number]]) ➤ Outer and inner radius (in pixels)
+
+NOTE: bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
