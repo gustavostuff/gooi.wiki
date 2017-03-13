@@ -1,3 +1,10 @@
+### 0.0.3
+* Added multiline [labels](https://github.com/tavuntu/gooi/wiki/Using-components#label)
+* Added multiline [buttons](https://github.com/tavuntu/gooi/wiki/Using-components#button)
+* [Modal](https://github.com/tavuntu/gooi/wiki/Using-components#modal) improvements
+* [Joystick](https://github.com/tavuntu/gooi/wiki/Using-components#joystick) improvements
+* Fixed: apply style to children when applying to panel
+
 ### 0.0.2
 * Added [Joystick:noScaling()](https://github.com/tavuntu/gooi/wiki/Using-components#functions-8)
 * Added [Joystick:anyPoint()](https://github.com/tavuntu/gooi/wiki/Using-components#functions-8)
