@@ -242,6 +242,7 @@ gooi.newJoy({
 * noScaling() ➤ To not scale image set as stick
 * anyPoint() ➤ To move stick even if the touch/click is not over it
 * setDigital() ➤ Converts from analog to an 8 direction joystick, arcade style
+* direction() ➤ Returns "l", "r", "u" "d", "bl", "br", "tl" or "tr" when digital
 
 #Knob
 ### Builder:
