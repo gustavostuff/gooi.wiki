@@ -268,9 +268,13 @@ gooi.newKnob({
 For this component see [Using panels](https://github.com/tavuntu/gooi/wiki/Using-panels) section
 
 #Modal
-Modals are little windows which you can't close until you choose an action like "OK", "Cancel" or "Yes". The syntax is simple:
+Modals are little windows which you can't close until an action is selected, the possible actions are: "OK", "Cancel" and "Yes" (labels are parametrizable). GÖÖi has alert() and confirm() modals, the syntax in simple:
 ```lua
 gooi.alert("This is a message!")
+-- or:
+gooi.alert("This is a message!", function()
+    -- do something when OK
+end)
 ```
 Result:
 
@@ -279,11 +283,43 @@ Result:
 gooi.confirm("Are you sure?", function()
     -- do something if Yes
 end)
+
+-- or:
+
+gooi.confirm("Are you sure?", function()
+    -- do something if Yes
+end, function()
+    -- do something if Cancel
+end)
 ```
 Result:
 
 [![ss9.png](https://s28.postimg.org/7htysl1bh/ss9.png)](https://postimg.org/image/vlkqgvjs9/)
 
+Both confirm() and alert() can accept a table:
+
+```lua
+gooi.alert({
+	msg = "This is an alert!",
+	ok = function()
+		gooi.alert("You pressed Yup")
+	end,
+	okText = "Yup"
+})
+```
+```lua
+gooi.confirm({
+	msg = "Do you like GÖÖi?",
+	ok = function()
+		gooi.alert("Yay!")
+	end,
+	cancel = function()
+		gooi.alert(":(")
+	end,
+	okText = "Yup",
+	cancelText = "Nope"
+})
+```
 #Tooltip
 A tooltip is not a component itselft but an attribute, the usage is simple:
 ```lua
