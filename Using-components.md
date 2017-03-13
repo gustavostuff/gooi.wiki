@@ -241,6 +241,7 @@ gooi.newJoy({
 * noSpring() ➤ Using this, the joystick stays in the given position/direction
 * noScaling() ➤ To not scale image set as stick
 * anyPoint() ➤ To move stick even if the touch/click is not over it
+* setDigital() ➤ Converts from analog to an 8 direction joystick, arcade style
 
 #Knob
 ### Builder:
