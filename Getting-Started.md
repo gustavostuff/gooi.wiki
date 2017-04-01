@@ -8,6 +8,10 @@ function love.load()
 	end)
 end
 
+function love.update(dt)
+        gooi.update(dt)
+end
+
 function love.draw()
 	gooi.draw()
 end
