@@ -16,7 +16,7 @@ Part of the API is applicable for any component, see this:
 * [Generic Component](#generic-component)
 
 
-#Label
+# Label
 ### Builder:
 ```lua
 gooi.newLabel([table|string[,number,number[,number,number]]])
@@ -42,7 +42,7 @@ gooi.newLabel({
 * setAlign(string) ➤ "left", "center" or "right"
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
-#Button
+# Button
 ### Builder:
 ```lua
 gooi.newButton([table|string[,number,number[,number,number]]])
@@ -68,7 +68,7 @@ gooi.newButton({
 * setAlign(string) ➤ "left", "center" or "right"
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
-#Slider
+# Slider
 ###Builder:
 ```lua
 gooi.newSlider([table|number[,number,number[,number,number]]])
@@ -93,7 +93,7 @@ gooi.newSlider({
 * setValue(number) ➤ A number between 0 and 1
 * getValue() ➤ Returns a number between 0 and 1, with format #.##
 
-#Check Box
+# Check Box
 ###Builder:
 ```lua
 gooi.newCheck([table|string[,number,number[,number,number]]])
@@ -116,7 +116,7 @@ gooi.newCheck({
 ### Functions:
 * change() ➤ Toogle checked state
 
-#Radio Button
+# Radio Button
 ###Builder:
 ```lua
 gooi.newRadio([table|string,string[,number,number[,number,number]]])
@@ -141,7 +141,7 @@ gooi.newRadio({
 * setRadioGroup(string) ➤ Different to any GUI group, prefereably
 * select() ➤ Selects this radio
 
-#Text Field
+# Text Field
 ###Builder:
 ```lua
 gooi.newText([table|string[,number,number[,number,number]]])
@@ -164,7 +164,7 @@ gooi.newText({
 * getText() ➤ Returns the current text
 * setText(string) ➤ Sets the text
 
-#Progress Bar
+# Progress Bar
 ### Builder:
 ```lua
 gooi.newBar([table|number[,number,number[,number,number]]])
@@ -190,7 +190,7 @@ gooi.newBar({
 * increaseAt(number) ➤ Same as decreaseAt(), in the other direction
 * setWidth(w) ➤ Sets the width of the component
 
-#Spinner
+# Spinner
 ### Builder:
 ```lua
 gooi.newSpinner([table|number,number,number[,number,number[,number,number]]])
@@ -215,7 +215,7 @@ gooi.newSpinner({
 * minus() ➤ Subtracts 1 to the current value
 * getValue() ➤ Returns the current value
 
-#Joystick
+# Joystick
 ### Builder:
 ```lua
 gooi.newJoy([table|number,number[number,number,[string|(LÖVE Image)]]])
@@ -244,7 +244,7 @@ gooi.newJoy({
 * setDigital() ➤ Converts from analog to an 8 direction joystick, arcade style
 * direction() ➤ Returns "l", "r", "u" "d", "bl", "br", "tl" or "tr" when digital
 
-#Knob
+# Knob
 ### Builder:
 ```lua
 gooi.newKnob([table|number[number,number,number]])
@@ -265,10 +265,10 @@ gooi.newKnob({
 * getValue() ➤ Returns a number between 0 and 1, with format #.##
 * setValue(number) ➤ A number between 0 and 1
 
-#Panel
+# Panel
 For this component see [Using panels](https://github.com/tavuntu/gooi/wiki/Using-panels) section
 
-#Modal
+# Modal
 Modals are little windows which you can't close until an action is selected, the possible actions are: "OK", "Cancel" and "Yes" (labels are parametrizable). GÖÖi has alert() and confirm() modals, the syntax in simple:
 ```lua
 gooi.alert("This is a message!")
@@ -321,7 +321,7 @@ gooi.confirm({
 	cancelText = "Nope"
 })
 ```
-#Tooltip
+# Tooltip
 A tooltip is not a component itselft but an attribute, the usage is simple:
 ```lua
 gooi.newButton("new button"):setTooltip("this is a tooltip")
