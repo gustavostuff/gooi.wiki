@@ -327,7 +327,7 @@ A tooltip is not a component itselft but an attribute, the usage is simple:
 gooi.newButton("new button"):setTooltip("this is a tooltip")
 ```
 
-#Generic component
+# Generic component
 
 Generic components are created implicitly when a button, a label or any other one is created (something similar to Heritage in Java or Python). This is the list of generic functions:
 * setGroup(string) ➤ Defines the GUI group, see [Using groups](https://github.com/tavuntu/gooi/wiki/Using-groups) for details
