@@ -1,30 +1,9 @@
 Let's create a button with an event. X and Y coordinates are 10 and 10 by default, width and height fit the text:
 
 ```lua
-require "gooi"
-function love.load()
-	gooi.newButton("Exit"):onRelease(function()
-		love.event.quit()
-	end)
-end
-
-function love.update(dt)
-        gooi.update(dt)
-end
-
-function love.draw()
-	gooi.draw()
-end
-
-function love.mousepressed(x, y, button)  gooi.pressed() end
-function love.mousereleased(x, y, button) gooi.released() end
-
--- Use these for Android:
---[[
-	function love.touchpressed(id, x, y)  gooi.pressed(id, x, y) end
-	function love.touchreleased(id, x, y) gooi.released(id, x, y) end
-	function love.touchmoved(id, x, y)    gooi.moved(id, x, y) end
-]]
+connect(2) call to /dev/shm/jack-1000/default/jack_0 failed (err=No such file or directory)
+attempt to connect to server failed
+[Finished in 13.7s]
 ```
 
 Result:
@@ -49,10 +28,7 @@ function love.load()
             love.event.quit()
         end)
     end)
-    :bg("#FFFF00")-- yellow
-    :fg({0, 0, 0})-- black
-    :setRadius(6)-- corner radius
-    :border(3, "#FF8800")-- 3 pixels width, orange
+    :warning()
 
 end
 
@@ -87,17 +63,16 @@ function love.load()
             love.event.quit()
         end)
     end)
-    :bg("#FFFF00")-- yellow
-    :fg({0, 0, 0})-- black
-    :setRadius(6)-- corner radius
-    :border(3, "#FF8800")-- 3 pixels width, orange
+    :warning()
 
-    slider = gooi.newSlider(1) -- move it to change from yellow to red
+    slider = gooi.newSlider()
 end
+
 function love.update(dt)
     gooi.update(dt)
     btn.style.bgColor[2] = slider:getValue() * 255
 end
+
 function love.draw()
     gooi.draw()
 end
