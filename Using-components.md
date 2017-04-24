@@ -69,7 +69,7 @@ gooi.newButton({
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
 # Slider
-###Builder:
+### Builder:
 ```lua
 gooi.newSlider([table|number[,number,number[,number,number]]])
 ```
@@ -94,7 +94,7 @@ gooi.newSlider({
 * getValue() ➤ Returns a number between 0 and 1, with format #.##
 
 # Check Box
-###Builder:
+### Builder:
 ```lua
 gooi.newCheck([table|string[,number,number[,number,number]]])
 ```
@@ -117,7 +117,7 @@ gooi.newCheck({
 * change() ➤ Toogle checked state
 
 # Radio Button
-###Builder:
+### Builder:
 ```lua
 gooi.newRadio([table|string,string[,number,number[,number,number]]])
 ```
@@ -142,7 +142,7 @@ gooi.newRadio({
 * select() ➤ Selects this radio
 
 # Text Field
-###Builder:
+### Builder:
 ```lua
 gooi.newText([table|string[,number,number[,number,number]]])
 ```
