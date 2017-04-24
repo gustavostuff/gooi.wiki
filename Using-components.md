@@ -344,5 +344,12 @@ Generic components are created implicitly when a button, a label or any other on
 * bg([string|table]) ➤ Changes the background, it can be a CSS string or an RGB table
 * fg([string|table]) ➤ Same for the foreground (white by default)
 * setRadius([number,[number]]) ➤ Outer and inner radius (in pixels)
+* primary() ➤ bootstrap 4 style analog (default style)
+* success() ➤ bootstrap 4 style analog
+* info() ➤ bootstrap 4 style analog
+* warning() ➤ bootstrap 4 style analog
+* danger() ➤ bootstrap 4 style analog
+* secondary() ➤ bootstrap 4 style analog
+* inverted() ➤ bootstrap 4 style analog
 
-NOTE: bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
+**NOTE**: bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
