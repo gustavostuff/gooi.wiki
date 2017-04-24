@@ -21,21 +21,22 @@ Part of the API is applicable for any component, see this:
 ```lua
 gooi.newLabel([table|string[,number,number[,number,number]]])
 ```
+### Examples (0.0.4+)
 ```lua
--- Examples:
-gooi.newLabel("label")
-gooi.newLabel("label", 4, 8)
-gooi.newLabel("label", 4, 8, 100, 25)
 gooi.newLabel({
     text = "label",
     x = 4,
     y = 8,
     w = 100,
     h = 25,
-    align = "left", -- text alignment
     icon = "images/icon.png",
     group = "grp1" -- See details in "Using groups" section
 })
+```
+```lua
+gooi.newLabel("label")
+gooi.newLabel("label", 4, 8)
+gooi.newLabel("label", 4, 8, 100, 25)
 ```
 ### Functions:
 * setText(string|number) ➤ It uses tostring() internally
