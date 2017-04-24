@@ -50,7 +50,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-![image](https://s24.postimg.org/gy4w4ta79/ss2.png)
+![image](https://s14.postimg.org/d63civ68x/ss5.png)
 
 ## Channeling a value:
 (Note how update operations are needed here)
@@ -88,4 +88,4 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-[![ss4.png](https://s29.postimg.org/gb4c2msev/ss4.png)](https://postimg.org/image/vju9gem37/)
+![image](https://s15.postimg.org/ux3q8g7y3/ss4.png)
