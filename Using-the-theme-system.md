@@ -11,8 +11,6 @@ component.style = {
     borderWidth = 2, -- in pixels
     borderStyle = "rough", -- or "smooth"
     font = love.graphics.newFont(love.window.toPixels(13)),
-    mode3d = false, -- gives that subtle gradient on the given color
-    glass = false -- for a glass effect (horizon reflection)
 }
 ```
 use:
