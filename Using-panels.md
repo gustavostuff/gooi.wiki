@@ -5,7 +5,7 @@ Panels are special components which can hold other components. In GÖÖi, panels
 
 #Grid layout
 
-![grid_layout](https://s24.postimg.org/6u6r1qmit/ss3.png)
+![grid_layout](https://s30.postimg.org/4s4pl12o1/ss8.png)
 
 Note:
 * It's a 4x4 grid layout
@@ -16,28 +16,34 @@ The actual code would be this:
 ```lua
 require "gooi"
 function love.load()
-	panelGrid = gooi.newPanel(0, 0, 380, 150, "grid 4x4") -- x, y, w, h, layout
-	panelGrid:setRowspan(1, 1, 2)
-	panelGrid:setColspan(4, 3, 2)
-	panelGrid:add(
-		gooi.newButton("Fat Button"),
-		gooi.newButton("Button 1"),
-		gooi.newButton("Button 2"),
-		gooi.newButton("Button 3"),
-		gooi.newButton("Button X"),
-		gooi.newButton("Button Y"),
-		gooi.newButton("Button Z"),
-		gooi.newButton("Button ."),
-		gooi.newButton("Button .."),
-		gooi.newButton("Button ..."),
-		gooi.newButton("Button ...."),
-		gooi.newButton("Last Button"),
-		gooi.newCheck("Check 1"),
-		gooi.newCheck("Large Check")
-	)
+    panelGrid = gooi.newPanel({
+        x  = 0,
+        y = 0,
+        w = 430,
+        h = 150,
+        layout = "grid 4x4"
+    })
+    panelGrid:setRowspan(1, 1, 2)
+    panelGrid:setColspan(4, 3, 2)
+    panelGrid:add(
+        gooi.newButton({text = "Fat Button"}),
+        gooi.newButton({text = "Button 1"}),
+        gooi.newButton({text = "Button 2"}),
+        gooi.newButton({text = "Button 3"}),
+        gooi.newButton({text = "Button X"}),
+        gooi.newButton({text = "Button Y"}),
+        gooi.newButton({text = "Button Z"}),
+        gooi.newButton({text = "Button ."}),
+        gooi.newButton({text = "Button .."}),
+        gooi.newButton({text = "Button ..."}),
+        gooi.newButton({text = "Button ...."}),
+        gooi.newButton({text = "Last Button"}),
+        gooi.newCheck ({text = "Check 1"}),
+        gooi.newCheck ({text = "Large Check"})
+    )
 end
 function love.draw()
-	gooi.draw()
+    gooi.draw()
 end
 function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
@@ -47,7 +53,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 This layout was made for "in game" GUI's, so you can easily put components in "top-right", "bottom-left" and so on.
 
-![game_layout](https://s29.postimg.org/3s5pyo82v/ss4.png)
+![game_layout](https://s21.postimg.org/evk5ev7xz/ss9.png)
 
 Code:
 ```lua
