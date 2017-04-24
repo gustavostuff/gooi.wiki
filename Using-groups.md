@@ -13,7 +13,7 @@ function love.draw()
 end
 ```
 
-###Please note:
+### Please note:
 
 * If one or more components are not being drawn (using the gooi.draw([string]) function), it doesn't mean they won't react to clicks and stuff. For this reason, setEnabled() or setGroupEnabled() need to be used in conjunction, so we make sure they will be invisible _and_ disabled
 * In a different approach, if a component is explicitly hidden using ```setVisible(false)```, then we don't need to worry about using ```setEnabled(false)``` right after, the component won't do anything as long as we don't show it again
