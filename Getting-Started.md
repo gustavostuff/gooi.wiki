@@ -1,15 +1,23 @@
 Let's create a button with an event. X and Y coordinates are 10 and 10 by default, width and height fit the text:
 
 ```lua
-connect(2) call to /dev/shm/jack-1000/default/jack_0 failed (err=No such file or directory)
-attempt to connect to server failed
-[Finished in 13.7s]
-```
+require "gooi"
+function love.load()
+    gooi.newButton({text = "Exit"}):onRelease(function()
+        love.event.quit()
+    end)
+end
 
+function love.draw()
+    gooi.draw()
+end
+
+function love.mousepressed(x, y, button)  gooi.pressed() end
+function love.mousereleased(x, y, button) gooi.released() end
+```
 Result:
 
-[![ss1.png](https://s23.postimg.org/e89apmi3v/ss1.png)](https://postimg.org/image/uj9elxulj/)
-
+![image](https://s17.postimg.org/7c09ajfwv/ss3.png)
 ## Adding more:
 
 ```lua
@@ -42,8 +50,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-[![ss2.png](https://s28.postimg.org/3rtn6kkm5/ss2.png)](https://postimg.org/image/bxbp4q8ux/)
-[![ss3.png](https://s27.postimg.org/rnhr5lfrn/ss3.png)](https://postimg.org/image/pvosaowen/)
+![image](https://s24.postimg.org/gy4w4ta79/ss2.png)
 
 ## Channeling a value:
 (Note how update operations are needed here)
