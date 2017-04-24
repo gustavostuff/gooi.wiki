@@ -21,7 +21,7 @@ Part of the API is applicable for any component, see this:
 ```lua
 gooi.newLabel([table|string[,number,number[,number,number]]])
 ```
-### Examples (0.0.4+)
+### Examples
 ```lua
 gooi.newLabel({
     text = "label",
@@ -32,15 +32,13 @@ gooi.newLabel({
     icon = "images/icon.png",
     group = "grp1" -- See details in "Using groups" section
 })
-```
-```lua
-gooi.newLabel("label")
-gooi.newLabel("label", 4, 8)
-gooi.newLabel("label", 4, 8, 100, 25)
+gooi.newLabel("label") -- Removed in 0.0.4
+gooi.newLabel("label", 4, 8) -- Removed in 0.0.4
+gooi.newLabel("label", 4, 8, 100, 25) -- Removed in 0.0.4
 ```
 ### Functions:
 * setText(string|number) ➤ It uses tostring() internally
-* setAlign(string) ➤ "left", "center" or "right"
+* setAlign(string) ➤ "left", "center" or "right" **Removed in 0.0.4**
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
 # Button
