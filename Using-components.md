@@ -203,7 +203,7 @@ gooi.alert({
 ![image](https://s24.postimg.org/5bb9y3un9/ss1.png)
 ```lua
 gooi.confirm({
-    text = "DO you like GOOi?",
+    text = "Do you like GOOi?",
     ok = function()
         -- Yay!
     end,
