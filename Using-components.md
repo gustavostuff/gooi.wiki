@@ -17,11 +17,6 @@ Part of the API is applicable for any component, see this:
 
 
 # Label
-### Builder:
-```lua
-gooi.newLabel([table|string[,number,number[,number,number]]])
-```
-### Examples
 ```lua
 gooi.newLabel({
     text = "label",
@@ -32,9 +27,6 @@ gooi.newLabel({
     icon = "images/icon.png",
     group = "grp1" -- See details in "Using groups" section
 })
-gooi.newLabel("label") -- Removed in 0.0.4
-gooi.newLabel("label", 4, 8) -- Removed in 0.0.4
-gooi.newLabel("label", 4, 8, 100, 25) -- Removed in 0.0.4
 ```
 ### Functions:
 * setText(string|number) ➤ It uses tostring() internally
@@ -42,15 +34,7 @@ gooi.newLabel("label", 4, 8, 100, 25) -- Removed in 0.0.4
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
 # Button
-### Builder:
 ```lua
-gooi.newButton([table|string[,number,number[,number,number]]])
-```
-```lua
--- Examples:
-gooi.newButton("button")
-gooi.newButton("button", 4, 8)
-gooi.newButton("button", 4, 8, 100, 25)
 gooi.newButton({
     text = "button",
     x = 4,
@@ -64,20 +48,11 @@ gooi.newButton({
 ```
 ### Functions:
 * setText(string|number) ➤ It uses tostring() internally
-* setAlign(string) ➤ "left", "center" or "right"
+* setAlign(string) ➤ "left", "center" or "right" **Removed in 0.0.4**
 * setIcon(string|[Image](https://love2d.org/wiki/Image)) ➤ The string is the path to image
 
 # Slider
-### Builder:
 ```lua
-gooi.newSlider([table|number[,number,number[,number,number]]])
-```
-```lua
--- Examples:
-gooi.newSlider()-- Default value = 0.5
-gooi.newSlider(0.3)
-gooi.newSlider(0.3, 4, 8)
-gooi.newSlider(0.3, 4, 8, 100, 25)
 gooi.newSlider({
     value = 0.3,
     x = 4,
@@ -93,12 +68,7 @@ gooi.newSlider({
 * getValue() ➤ Returns a number between 0 and 1, with format #.##
 
 # Check Box
-### Builder:
 ```lua
-gooi.newCheck([table|string[,number,number[,number,number]]])
-```
-```lua
--- Examples:
 gooi.newCheck("checkbox")
 gooi.newCheck("checkbox", 4, 8)
 gooi.newCheck("checkbox", 4, 8, 100, 25)
@@ -116,15 +86,8 @@ gooi.newCheck({
 * change() ➤ Toogle checked state
 
 # Radio Button
-### Builder:
-```lua
-gooi.newRadio([table|string,string[,number,number[,number,number]]])
-```
 ```lua
 -- Examples:
-gooi.newRadio("radio", "civil-status")
-gooi.newRadio("radio", "civil-status", 4, 8)
-gooi.newRadio("radio", "civil-status", 4, 8, 100, 25)
 gooi.newRadio({
     text = "radio",
     radioGroup = "civil-status" -- similar to radio name attribute in HTML
@@ -141,15 +104,7 @@ gooi.newRadio({
 * select() ➤ Selects this radio
 
 # Text Field
-### Builder:
 ```lua
-gooi.newText([table|string[,number,number[,number,number]]])
-```
-```lua
--- Examples:
-gooi.newText("text")
-gooi.newText("text", 4, 8)
-gooi.newText("text", 4, 8, 100, 25)
 gooi.newText({
     text = "radio",
     x = 4,
@@ -164,15 +119,7 @@ gooi.newText({
 * setText(string) ➤ Sets the text
 
 # Progress Bar
-### Builder:
 ```lua
-gooi.newBar([table|number[,number,number[,number,number]]])
-```
-```lua
--- Examples:
-gooi.newBar(0.75) -- default value = 0.5
-gooi.newBar(0.75, 4, 8)
-gooi.newBar(0.75, 4, 8, 100, 25)
 gooi.newBar({
     value = 0.75,
     x = 4,
@@ -190,14 +137,7 @@ gooi.newBar({
 * setWidth(w) ➤ Sets the width of the component
 
 # Spinner
-### Builder:
 ```lua
-gooi.newSpinner([table|number,number,number[,number,number[,number,number]]])
-```
-```lua
--- Examples:
-gooi.newSpinner(-20, 20, 0) -- Min, max and current value
-gooi.newSpinner(-20, 20, 0, 4, 8, 100, 25)
 gooi.newSpinner({
     min = -20,
     max = 20,
@@ -215,15 +155,7 @@ gooi.newSpinner({
 * getValue() ➤ Returns the current value
 
 # Joystick
-### Builder:
 ```lua
-gooi.newJoy([table|number,number[number,number,[string|(LÖVE Image)]]])
-```
-```lua
--- Examples:
-gooi.newJoy(100, 100)
-gooi.newJoy(100, 100, 100 , 0.2) -- deadzone = 20%
-gooi.newJoy(100, 100, 100 , 0.2, "path/to/image.png")
 gooi.newJoy({
     x = 4,
     y = 8,
@@ -244,14 +176,7 @@ gooi.newJoy({
 * direction() ➤ Returns "l", "r", "t" "b", "bl", "br", "tl" or "tr" when digital
 
 # Knob
-### Builder:
 ```lua
-gooi.newKnob([table|number[number,number,number]])
-```
-```lua
--- Examples:
-gooi.newKnob(0.2)
-gooi.newKnob(0.2, 4, 8, 100)
 gooi.newKnob({
     value = 0.2 -- default = 0.5
     x = 4,
@@ -269,61 +194,11 @@ For this component see [Using panels](https://github.com/tavuntu/gooi/wiki/Using
 
 # Modal
 Modals are little windows which you can't close until an action is selected, the possible actions are: "OK", "Cancel" and "Yes" (labels are parametrizable). GÖÖi has alert() and confirm() modals, the syntax in simple:
-```lua
-gooi.alert("This is a message!")
--- or:
-gooi.alert("This is a message!", function()
-    -- do something when OK
-end)
-```
-Result:
 
-[![ss8.png](https://s29.postimg.org/ba9knc91z/ss8.png)](https://postimg.org/image/eh446ythv/)
-```lua
-gooi.confirm("Are you sure?", function()
-    -- do something if Yes
-end)
-
--- or:
-
-gooi.confirm("Are you sure?", function()
-    -- do something if Yes
-end, function()
-    -- do something if Cancel
-end)
-```
-Result:
-
-[![ss9.png](https://s28.postimg.org/7htysl1bh/ss9.png)](https://postimg.org/image/vlkqgvjs9/)
-
-Both confirm() and alert() can accept a table:
-
-```lua
-gooi.alert({
-	msg = "This is an alert!",
-	ok = function()
-		gooi.alert("You pressed Yup")
-	end,
-	okText = "Yup"
-})
-```
-```lua
-gooi.confirm({
-	msg = "Do you like GÖÖi?",
-	ok = function()
-		gooi.alert("Yay!")
-	end,
-	cancel = function()
-		gooi.alert(":(")
-	end,
-	okText = "Yup",
-	cancelText = "Nope"
-})
-```
 # Tooltip
 A tooltip is not a component itselft but an attribute, the usage is simple:
 ```lua
-gooi.newButton("new button"):setTooltip("this is a tooltip")
+gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 ```
 
 # Generic component
