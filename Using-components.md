@@ -213,7 +213,7 @@ gooi.confirm({
 ```
 ![image](https://s24.postimg.org/gy4w4ta79/ss2.png)
 # Tooltip
-A tooltip is not a component itselft but an attribute, the usage is simple:
+A tooltip is not a component itself but an attribute, the usage is simple:
 ```lua
 gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 ```
