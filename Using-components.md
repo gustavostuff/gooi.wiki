@@ -170,7 +170,7 @@ gooi.newJoy({
 * setImage(string|[Image](https://love2d.org/wiki/Image)) ➤ Sets an image as the actual joystick
 * noSpring() ➤ Using this, the joystick stays in the given position/direction
 * noScaling() ➤ To not scale image set as stick
-* anyPoint() ➤ To move stick even if the touch/click is not over it
+* anyPoint() ➤ To move stick even if the touch/click is not over the central circle
 * setDigital() ➤ Converts from analog to an 8 direction joystick, arcade style
 * direction() ➤ Returns "l", "r", "t" "b", "bl", "br", "tl" or "tr" when digital
 
