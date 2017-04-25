@@ -41,7 +41,6 @@ gooi.newButton({
     y = 8,
     w = 100,
     h = 25,
-    align = "left",
     icon = "images/icon.png",
     group = "grp1"
 })
