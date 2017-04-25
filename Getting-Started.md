@@ -31,9 +31,12 @@ function love.load()
         h = 35,
         icon = "imgs/exit.png"
     }):onRelease(function()
-        gooi.confirm("Are you sure?", function()
-            love.event.quit()
-        end)
+        gooi.confirm({
+            text = "Are you sure?",
+            ok = function()
+                love.event.quit()
+            end
+        })
     end)
     :warning()
 
@@ -64,9 +67,12 @@ function love.load()
         h = 35,
         icon = "imgs/exit.png"
     }):onRelease(function()
-        gooi.confirm("Are you sure?", function()
-            love.event.quit()
-        end)
+        gooi.confirm({
+            text = "Are you sure?",
+            ok = function()
+                love.event.quit()
+            end
+        })
     end)
     :warning()
 
