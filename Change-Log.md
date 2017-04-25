@@ -1,3 +1,22 @@
+### 0.0.4
+* Builders need a table now, including dialogs, this is not valid anymore: `gooi.newButton('Text')`
+* [Bootstrap 4 styles](https://github.com/tavuntu/gooi/wiki/Using-components#generic-component) (primary, success, etc.)
+* Added support for cursor movement in text fields
+* Added gooi.mode3d()
+* Added gooi.glass()
+* Added gooi.shadow()
+* Added Button:left()
+* Added Button:center()
+* Added Button:right()
+* Added Label:left()
+* Added Label:center()
+* Added Label:right()
+* Removed Label:setAlign() and Button:setAlign()
+* Removed mode2d and glass properties from the style object
+* CheckBox text outside of component when not w is given
+* RadioButton text outside of box when not w is given
+* Added gooi.keyreleased(key, scancode)
+
 ### 0.0.3
 * Added multiline [labels](https://github.com/tavuntu/gooi/wiki/Using-components#label)
 * Added multiline [buttons](https://github.com/tavuntu/gooi/wiki/Using-components#button)
