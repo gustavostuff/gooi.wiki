@@ -82,7 +82,7 @@ gooi.newCheck({
 })
 ```
 ### Functions:
-* change() ➤ Toogle checked state
+* change() ➤ Toggles the checked state
 
 # Radio Button
 ```lua
