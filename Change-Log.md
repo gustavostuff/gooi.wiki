@@ -1,5 +1,6 @@
 ### 0.0.4
-* Builders need a table now, including dialogs, this is not valid anymore: `gooi.newButton('Text')` this is valid: `gooi.newButton({text = 'Text'})`
+* Builders need a table now, including dialogs, this is not valid anymore: `gooi.newButton('Text')`
+* This is valid now: `gooi.newButton({text = 'Text'})`
 * Several visual modifications
 * [Bootstrap 4 styles](https://github.com/tavuntu/gooi/wiki/Using-components#generic-component) (primary, success, etc.)
 * Added support for cursor movement in text fields
