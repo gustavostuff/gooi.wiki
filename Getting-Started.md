@@ -29,7 +29,6 @@ function love.load()
         y = 100,
         w = 150,
         h = 35,
-        align = "left",
         icon = "imgs/exit.png"
     }):onRelease(function()
         gooi.confirm("Are you sure?", function()
@@ -63,7 +62,6 @@ function love.load()
         y = 100,
         w = 150,
         h = 35,
-        align = "left",
         icon = "imgs/exit.png"
     }):onRelease(function()
         gooi.confirm("Are you sure?", function()
