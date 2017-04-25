@@ -225,7 +225,7 @@ Generic components are created implicitly when a button, a label or any other on
 * setVisible(boolean) ➤ To hide/show the current component and its children, if any
 * setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
 * setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
-* setGroupEnable(string) ➤ Applies setEnabled() to all the components of a given group
+* setGroupEnabled(string) ➤ Applies setEnabled() to all the components of a given group
 * getByGroup(string) ➤ Gets a list of elements matching the group like "menu_screen"
 * getByGroupAndType(string, string) ➤ "select_character_screen" and "button", for instance
 * setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque
