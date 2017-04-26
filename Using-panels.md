@@ -3,7 +3,7 @@ Panels are special components which can hold other components. In GÖÖi, a Pane
 * [Game layout](#game-layout)
 * [Functions](#functions)
 
-#Grid layout
+### Grid layout
 
 ![grid_layout](https://s30.postimg.org/4s4pl12o1/ss8.png)
 
@@ -49,7 +49,7 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-#Game layout
+### Game layout
 
 This layout was made for "in game" GUI's, so you can easily put components in "top-right", "bottom-left" and so on.
 
@@ -73,7 +73,7 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-#Functions
+### Functions
 
 * add([component](https://github.com/tavuntu/gooi/blob/master/gooi/component.lua)[,string]) ➤ it adds a new component to the panel (the string is for game layout and it can be "t-l", "t-r", "b-l" or "b-r")
 * debug() ➤ Shows the grid structure for grid layouts
