@@ -1,4 +1,4 @@
-Panels are special components which can hold other components. In GÖÖi, panels and layouts are pretty much the same because we need the first one to access the second one.
+Panels are special components which can hold other components. In GÖÖi, a Panel and Layout are pretty much the same because we need the first one to access the second one.
 * [Grid layout](#grid-layout)
 * [Game layout](#game-layout)
 * [Functions](#functions)
