@@ -220,14 +220,11 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 
 # Generic component
 
-Generic components are created implicitly when a button, a label or any other one is created (something similar to Heritage in Java or Python). This is the list of generic functions:
+### All GOOi components can access this functions:
+
 * setGroup(string) ➤ Defines the GUI group, see [Using groups](https://github.com/tavuntu/gooi/wiki/Using-groups) for details
 * setVisible(boolean) ➤ To hide/show the current component and its children, if any
-* setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
 * setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
-* setGroupEnabled(string) ➤ Applies setEnabled() to all the components of a given group
-* getByGroup(string) ➤ Gets a list of elements matching the group like "menu_screen"
-* getByGroupAndType(string, string) ➤ "select_character_screen" and "button", for instance
 * setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque
 * setBounds(string) ➤ Sets the bounds of the component, useful for the "free" ones (no layout)
 * overIt([number,number]) ➤ Returns true if the mouse or touch is over the given component
@@ -242,5 +239,13 @@ Generic components are created implicitly when a button, a label or any other on
 * danger() ➤ bootstrap 4 style analog
 * secondary() ➤ bootstrap 4 style analog
 * inverted() ➤ bootstrap 4 style analog
+
+### This ones are called directly from the `gooi` table:
+
+* setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
+* setGroupEnabled(string) ➤ Applies setEnabled() to all the components of a given group
+* getByGroup(string) ➤ Gets a list of elements matching the group like "menu_screen"
+* getByGroupAndType(string, string) ➤ "select_character_screen" and "button", for instance
+* setStyle(object) ➤ An object with the style properties, see [Using the theme system](https://github.com/tavuntu/gooi/wiki/Using-the-theme-system) for details
 
 **NOTE**: bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
