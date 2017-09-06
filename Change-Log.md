@@ -2,8 +2,8 @@
 * Background image for components with `component:setBGImage(string|Image)`
 * Changed curves resolution from 50 to 25 (helps performance)
 * Added :getText() function on text fields
-* Radius and innerRadius are now love.window.toPixels(3)
-* borderWidth is equals to love.window.toPixels(2)
+* Radius and innerRadius are now `love.window.toPixels(3)`
+* borderWidth is equals to `love.window.toPixels(2)`
 * Some visual fixes in Grid layout
 * Small visual change in Progress Bars
 
