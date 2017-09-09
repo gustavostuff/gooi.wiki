@@ -238,7 +238,7 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 * secondary() ➤ bootstrap 4 style analog
 * inverted() ➤ bootstrap 4 style analog
 
-### This ones are called directly from the `gooi` table:
+### These ones are called directly from the `gooi` table:
 
 * setGroupVisible(string) ➤ Applies setVisible() to all the components of a given group
 * setGroupEnabled(string) ➤ Applies setEnabled() to all the components of a given group
