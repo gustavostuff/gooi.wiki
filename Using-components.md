@@ -68,9 +68,6 @@ gooi.newSlider({
 
 # Check Box
 ```lua
-gooi.newCheck("checkbox")
-gooi.newCheck("checkbox", 4, 8)
-gooi.newCheck("checkbox", 4, 8, 100, 25)
 gooi.newCheck({
     text = "checkbox",
     x = 4,
@@ -227,6 +224,7 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 * setEnabled(boolean) ➤ To enable/disable the current component and its children, if any
 * setOpaque(boolean) ➤ Useful for labels, though they can look like buttons when opaque
 * setBounds(number, number[, number, number]) ➤ Receives x, y, w and h
+* setBGImage(string|Image) ➤ Sets a background image for the component (stretched)
 * overIt([number,number]) ➤ Returns true if the mouse or touch is over the given component
 * setStyle(object) ➤ An object with the style properties, see [Using the theme system](https://github.com/tavuntu/gooi/wiki/Using-the-theme-system) for details
 * bg([string|table]) ➤ Changes the background, it can be a CSS string or an RGB table
