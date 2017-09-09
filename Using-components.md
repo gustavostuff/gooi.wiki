@@ -217,7 +217,7 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 
 # Generic component
 
-### All GOOi components can access this functions:
+### All GOOi components can access these functions:
 
 * setGroup(string) ➤ Defines the GUI group, see [Using groups](https://github.com/tavuntu/gooi/wiki/Using-groups) for details
 * setVisible(boolean) ➤ To hide/show the current component and its children, if any
