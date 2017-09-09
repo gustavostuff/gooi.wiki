@@ -9,7 +9,7 @@ component.style = {
     showBorder = true, -- border for components
     borderColor = component.colors.blue,
     borderWidth = love.window.toPixels(2), -- in pixels
-    borderStyle = "smooth", -- or "smooth"
+    borderStyle = "smooth", -- or "rough"
     font = love.graphics.newFont(love.window.toPixels(13)),
 }
 ```
