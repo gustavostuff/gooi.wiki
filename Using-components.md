@@ -14,7 +14,8 @@
 
 Part of the API is applicable for any component, see this:
 * [Generic Component](#generic-component)
-* Don't forget: [Important Notes](#notes)
+And don't forget:
+* [Important Notes](#notes)
 
 
 # Label
