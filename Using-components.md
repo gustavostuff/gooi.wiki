@@ -252,3 +252,15 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 ## NOTES:
 * bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
 * when using GOOi in a desktop environment, call gooi.desktopMode() before creating any component
+* Depending on how complex the GUI is, gooi.update(), gooi.keypressed() and other may or may not be needed, even so, it is recommended to use all of these even if you're using only a button and a label:
+```lua
+function love.mousepressed(x, y, button)     gooi.pressed() end
+function love.mousereleased(x, y, button)    gooi.released() end
+function love.textinput(text)                gooi.textinput(text) end
+function love.keypressed(k, code, isrepeat)  gooi.keypressed(k, code) end
+function love.keyreleased(k, code, isrepeat) gooi.keyreleased(k, code) end
+
+function love.update(dt)
+  love.update(dt)
+end
+```
