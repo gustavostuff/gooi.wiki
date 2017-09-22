@@ -15,6 +15,8 @@
 Part of the API is applicable for any component, see this:
 * [Generic Component](#generic-component)
 
+[Important Notes]()
+
 
 # Label
 ```lua
