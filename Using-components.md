@@ -246,4 +246,6 @@ gooi.newButton({text = "new button"}):setTooltip("this is a tooltip")
 * getByGroupAndType(string, string) ➤ "select_character_screen" and "button", for instance
 * setStyle(object) ➤ An object with the style properties, see [Using the theme system](https://github.com/tavuntu/gooi/wiki/Using-the-theme-system) for details
 
-**NOTE**: bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
+**NOTE**:
+* bg(string|table) shouldn't be used in love.update or love.draw, it can be slow, in the other hand, bg() with no parameters is safe to use anywhere
+* when using GOOi in a desktop environment, call gooi.desktopMode() before creating any component
