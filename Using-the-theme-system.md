@@ -4,12 +4,12 @@ component.style = {
     bgColor = component.colors.blue,
     fgColor = component.colors.white, -- Foreground color
     tooltipFont = love.graphics.newFont(love.window.toPixels(11)), -- tooltips are smaller than the main font
-    radius = love.window.toPixels(3), -- radius for the outer shapes of components
-    innerRadius = love.window.toPixels(3), -- For the inner ones
+    radius = 2, -- raw pixels
+    innerRadius = 2, -- raw pixels
     showBorder = true, -- border for components
     borderColor = component.colors.blue,
     borderWidth = love.window.toPixels(2), -- in pixels
-    borderStyle = "smooth", -- or "rough"
+    borderStyle = "smooth", -- or "smooth"
     font = love.graphics.newFont(love.window.toPixels(13)),
 }
 ```
