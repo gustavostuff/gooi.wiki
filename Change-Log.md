@@ -1,3 +1,17 @@
+### 0.0.6
+* Fixed issue [#19](https://github.com/tavuntu/gooi/issues/19)
+* Fixed tooltips not showing on scaled GUI
+* Fixed some ugly pixels when using ```gooi.roughShapes()``` (new function)
+
+[![change_rough.png](https://s17.postimg.org/8t2s9ey9r/change_rough.png)](https://postimg.org/image/t0g81pvqz/)
+
+* Fixed tooltip not hiding after moving the mouse (```function love.mousemoved(x, y, dx, dy, istouch) gooi.moved() end``` is needed for this)
+* Fixed global declaration of ```x```, ```y```, ```w``` and ```h``` in component functions
+* Added property ```big``` (boolean) to dialog builders
+* Property ```style.innerRadius``` is back for more shapes
+* Some code refactoring here and there
+* A few visual changes
+
 ### 0.0.5
 * Background image for components with `component:setBGImage(string|Image)`
 * Changed curves resolution from 50 to 25 (helps performance)
