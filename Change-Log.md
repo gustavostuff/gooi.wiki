@@ -7,7 +7,9 @@
 
 * Fixed tooltip not hiding after moving the mouse (```function love.mousemoved(x, y, dx, dy, istouch) gooi.moved() end``` is needed for this)
 * Fixed global declaration of ```x```, ```y```, ```w``` and ```h``` in component functions
+* Fixed some visual issues on Android
 * Added property ```big``` (boolean) to dialog builders
+* Added ```gooi.vibrate([seconds])```
 * Property ```style.innerRadius``` is back for more shapes
 * Some code refactoring here and there
 * A few visual changes
