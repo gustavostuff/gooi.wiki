@@ -17,7 +17,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 ```
 Result:
 
-![image](https://s17.postimg.org/7c09ajfwv/ss3.png)
+[![ss2.png](https://s31.postimg.cc/f3vttrk4r/ss2.png)](https://postimg.cc/image/k2jc8anxj/)
 ## Adding more:
 
 ```lua
@@ -52,7 +52,7 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 Result:
 
-![image](https://s14.postimg.org/d63civ68x/ss5.png)
+[![ss3.png](https://s31.postimg.cc/4ibyhdnzf/ss3.png)](https://postimg.cc/image/byb836bon/)
 
 ## Channeling a value:
 (Note how update operations are needed here)
@@ -81,7 +81,7 @@ end
 
 function love.update(dt)
     gooi.update(dt)
-    btn.style.bgColor[2] = slider:getValue() * 255
+    btn.style.bgColor[2] = slider:getValue()
 end
 
 function love.draw()
@@ -92,4 +92,4 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
 ```
 
-![image](https://s15.postimg.org/ux3q8g7y3/ss4.png)
+[![ss4.png](https://s31.postimg.cc/8rgojo1kb/ss4.png)](https://postimg.cc/image/nnf7r9cyv/)
