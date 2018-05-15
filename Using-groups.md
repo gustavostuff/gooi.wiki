@@ -69,5 +69,5 @@ function love.mousepressed(x, y, button)  gooi.pressed() end
 
 Result:
 
-![image](https://s22.postimg.org/89jucuu2p/ss6.png)
-![image](https://s15.postimg.org/vzt3oah0b/ss7.png)
+[![ss5.png](https://s31.postimg.cc/xxhmqqnhn/ss5.png)](https://postimg.cc/image/vsx9pnluv/)
+[![ss6.png](https://s31.postimg.cc/q4qyyscdn/ss6.png)](https://postimg.cc/image/4ibyhrdt3/)
