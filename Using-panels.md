@@ -5,7 +5,7 @@ Panels are special components which can hold other components. In GÖÖi, a Pane
 
 ### Grid layout
 
-![grid_layout](https://s30.postimg.org/4s4pl12o1/ss8.png)
+[![ss7.png](https://s31.postimg.cc/akjl887e3/ss7.png)](https://postimg.cc/image/e45iy1a3r/)
 
 Note:
 * It's a 4x4 grid layout
@@ -17,7 +17,7 @@ The actual code would be this:
 require "gooi"
 function love.load()
     panelGrid = gooi.newPanel({
-        x  = 0,
+        x = 0,
         y = 0,
         w = 430,
         h = 150,
@@ -53,21 +53,21 @@ function love.mousereleased(x, y, button) gooi.released() end
 
 This layout was made for "in game" GUI's, so you can easily put components in "top-right", "bottom-left" and so on.
 
-![game_layout](https://s21.postimg.org/evk5ev7xz/ss9.png)
+[![ss8.png](https://s31.postimg.cc/5aemgkkgr/ss8.png)](https://postimg.cc/image/hp1egwbyv/)
 
 Code:
 ```lua
 require "gooi"
 function love.load()
-	panelGrid = gooi.newPanel(0, 0, 380, 300, "game")
-	panelGrid:add(gooi.newLabel("Score: 999999"), "t-l")
-	panelGrid:add(gooi.newBar(),                  "t-r")
-	panelGrid:add(gooi.newJoy({size = 70}),       "b-l")
-	panelGrid:add(gooi.newButton("Action 1"),     "b-r")
-	panelGrid:add(gooi.newButton("Action 2"),     "b-r")
+    panelGrid = gooi.newPanel({x = 0, y = 0, w = 800, h = 600, layout = "game"})
+    panelGrid:add(gooi.newLabel("Score: 999999"):left(), "t-l")
+    panelGrid:add(gooi.newBar(),                  "t-r")
+    panelGrid:add(gooi.newJoy({size = 70}),       "b-l")
+    panelGrid:add(gooi.newButton("Action 1"),     "b-r")
+    panelGrid:add(gooi.newButton("Action 2"),     "b-r")
 end
 function love.draw()
-	gooi.draw()
+    gooi.draw()
 end
 function love.mousepressed(x, y, button)  gooi.pressed() end
 function love.mousereleased(x, y, button) gooi.released() end
