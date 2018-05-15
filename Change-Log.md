@@ -1,3 +1,7 @@
+### 0.0.7
+* Fixed to work with LÖVE 0.11
+* Fixed images 404ing in README and Wiki
+
 ### 0.0.6
 * Fixed issue [#19](https://github.com/tavuntu/gooi/issues/19)
 * Fixed tooltips not showing on scaled GUI
